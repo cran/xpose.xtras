@@ -1,6 +1,6 @@
 Package: xpose.xtras
 Title: Extra Functionality for the 'xpose' Package
-Version: 0.2.2
+Version: 0.2.3
 Authors@R: 
     person("John", "Prybylski", , "jprybylski@gmail.com", role = c("aut", "cre", "cph"),
            comment = c(ORCID = "0000-0001-5802-0539"))
@@ -32,9 +32,9 @@ Config/roxygen2/version: 8.0.0
 Additional_repositories:
         https://mpn.metworx.com/snapshots/stable/2026-06-25
 NeedsCompilation: no
-Packaged: 2026-08-08 18:18:25 UTC; runner
+Packaged: 2026-11-30 15:34:50 UTC; runner
 Author: John Prybylski [aut, cre, cph] (ORCID:
     <https://orcid.org/0000-0001-5802-0539>)
 Maintainer: John Prybylski <jprybylski@gmail.com>
 Repository: CRAN
-Date/Publication: 2026-09-01 10:10:03 UTC
+Date/Publication: 2026-11-30 17:40:02 UTC
